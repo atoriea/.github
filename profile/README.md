@@ -1,4 +1,7 @@
-# Atoriea
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../brand/monogram/atoriea-logo-light.svg">
+  <img alt="Atoriea" width="280" src="../brand/monogram/atoriea-logo.svg">
+</picture>
 
 [English](#english) · [한국어](#한국어) · [日本語](#日本語)
 
